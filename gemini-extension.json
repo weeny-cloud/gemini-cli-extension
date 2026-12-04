@@ -1,0 +1,10 @@
+{
+  "name": "weeny-cloud",
+  "version": "1.0.0",
+  "description": "Deploy and manage apps on a persistent Linux server and share them with an HTTPS link.",
+  "mcpServers": {
+    "weeny-cloud": {
+      "httpUrl": "https://weeny.cloud/mcp"
+    }
+  }
+}
